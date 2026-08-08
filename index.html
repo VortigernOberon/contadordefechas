@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuenta Regresiva 18 de Septiembre</title>
+    <style>
+        body {
+            background-color: #263238; /* Color azul oscuro grisáceo */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        #texto_tiempo {
+            color: #80DEEA; /* Color Cyan */
+            font-size: 60px;
+            font-weight: bold;
+            text-align: center;
+            white-space: pre-line; /* Para que respete los saltos de línea \n */
+            transition: color 0.3s, font-size 0.3s; /* Animación suave */
+        }
+        .terminado {
+            color: #EF5350 !important; /* Color Rojo */
+            font-size: 70px !important;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="texto_tiempo">Calculando...</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
